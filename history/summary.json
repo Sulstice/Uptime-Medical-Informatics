@@ -13,7 +13,7 @@
     "time": 757,
     "timeDay": 1379,
     "timeWeek": 854,
-    "timeMonth": 803,
+    "timeMonth": 801,
     "timeYear": 730,
     "dailyMinutesDown": {
       "2025-12-14": 15,
@@ -37,10 +37,11 @@
     "time": 296,
     "timeDay": 1017,
     "timeWeek": 624,
-    "timeMonth": 549,
+    "timeMonth": 547,
     "timeYear": 343,
     "dailyMinutesDown": {
-      "2026-12-01": 896,
+      "2026-12-02": 153,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -403,8 +404,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -413,7 +413,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ida.loni.usc.edu.ico",
     "slug": "loni-image-data-archive",
     "status": "down",
-    "uptime": "74.35%",
+    "uptime": "74.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -424,7 +424,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 896,
+      "2026-12-02": 153,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -787,8 +788,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -808,7 +808,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 896,
+      "2026-12-02": 153,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1171,8 +1172,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -1180,16 +1180,16 @@
     "url": "http://www.cancerimagingarchive.net/",
     "icon": "https://icons.duckduckgo.com/ip3/www.cancerimagingarchive.net.ico",
     "slug": "the-cancer-imaging-archive",
-    "status": "up",
-    "uptime": "99.04%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.75%",
-    "uptimeMonth": "86.98%",
+    "status": "down",
+    "uptime": "99.05%",
+    "uptimeDay": "98.73%",
+    "uptimeWeek": "87.57%",
+    "uptimeMonth": "87.35%",
     "uptimeYear": "96.36%",
-    "time": 1083,
+    "time": 1082,
     "timeDay": 1187,
     "timeWeek": 893,
-    "timeMonth": 947,
+    "timeMonth": 938,
     "timeYear": 1066,
     "dailyMinutesDown": {
       "2025-12-17": 17,
@@ -1248,7 +1248,8 @@
       "2026-11-26": 412,
       "2026-11-27": 546,
       "2026-11-30": 236,
-      "2026-11-29": 41
+      "2026-11-29": 41,
+      "2026-12-02": 18
     }
   },
   {
@@ -1257,7 +1258,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/adni.loni.ucla.edu.ico",
     "slug": "alzheimer-s-disease-neuroimaging-initiative",
     "status": "down",
-    "uptime": "12.69%",
+    "uptime": "12.68%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1268,7 +1269,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 896,
+      "2026-12-02": 153,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -1631,8 +1633,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -1649,7 +1650,7 @@
     "time": 876,
     "timeDay": 784,
     "timeWeek": 893,
-    "timeMonth": 876,
+    "timeMonth": 865,
     "timeYear": 826,
     "dailyMinutesDown": {
       "2025-12-19": 15,
@@ -1719,10 +1720,11 @@
     "time": 1423,
     "timeDay": 431,
     "timeWeek": 740,
-    "timeMonth": 1736,
-    "timeYear": 1967,
+    "timeMonth": 1681,
+    "timeYear": 1972,
     "dailyMinutesDown": {
-      "2026-12-01": 896,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -2085,8 +2087,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -2095,7 +2096,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/marathon.csee.usf.edu.ico",
     "slug": "ddsm-digital-database-for-screening-mammography",
     "status": "down",
-    "uptime": "25.47%",
+    "uptime": "25.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2106,7 +2107,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 897,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -2469,8 +2471,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -2505,7 +2506,7 @@
     "time": 324,
     "timeDay": 384,
     "timeWeek": 363,
-    "timeMonth": 322,
+    "timeMonth": 325,
     "timeYear": 336,
     "dailyMinutesDown": {}
   },
@@ -2523,10 +2524,11 @@
     "time": 746,
     "timeDay": 523,
     "timeWeek": 268,
-    "timeMonth": 254,
+    "timeMonth": 251,
     "timeYear": 403,
     "dailyMinutesDown": {
-      "2026-12-01": 897,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -2889,8 +2891,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -2907,7 +2908,7 @@
     "time": 941,
     "timeDay": 907,
     "timeWeek": 785,
-    "timeMonth": 727,
+    "timeMonth": 725,
     "timeYear": 1026,
     "dailyMinutesDown": {}
   },
@@ -2925,7 +2926,7 @@
     "time": 736,
     "timeDay": 724,
     "timeWeek": 841,
-    "timeMonth": 718,
+    "timeMonth": 719,
     "timeYear": 824,
     "dailyMinutesDown": {}
   },
@@ -2961,8 +2962,8 @@
     "time": 594,
     "timeDay": 950,
     "timeWeek": 786,
-    "timeMonth": 666,
-    "timeYear": 566,
+    "timeMonth": 675,
+    "timeYear": 565,
     "dailyMinutesDown": {
       "2026-02-18": 19
     }
@@ -2981,8 +2982,8 @@
     "time": 575,
     "timeDay": 368,
     "timeWeek": 545,
-    "timeMonth": 612,
-    "timeYear": 607,
+    "timeMonth": 606,
+    "timeYear": 608,
     "dailyMinutesDown": {
       "2026-03-27": 68,
       "2026-03-29": 0,
@@ -3007,7 +3008,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ipal.cnrs.fr.ico",
     "slug": "mitos-dataset",
     "status": "down",
-    "uptime": "32.74%",
+    "uptime": "32.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -3015,7 +3016,7 @@
     "time": 3132,
     "timeDay": 2755,
     "timeWeek": 2632,
-    "timeMonth": 6014,
+    "timeMonth": 6157,
     "timeYear": 4762,
     "dailyMinutesDown": {
       "2026-10-17": 1224,
@@ -3337,8 +3338,8 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2026-12-01": 897,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -3391,7 +3392,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/emice.nci.nih.gov.ico",
     "slug": "cancer-image-database",
     "status": "down",
-    "uptime": "3.44%",
+    "uptime": "3.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -3399,8 +3400,8 @@
     "time": 659,
     "timeDay": 820,
     "timeWeek": 423,
-    "timeMonth": 361,
-    "timeYear": 605,
+    "timeMonth": 364,
+    "timeYear": 602,
     "dailyMinutesDown": {
       "2026-06-12": 1424,
       "2026-06-11": 1440,
@@ -3594,7 +3595,6 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
       "2026-08-17": 507,
       "2026-08-16": 1440,
       "2026-08-15": 1440,
@@ -3630,7 +3630,8 @@
       "2026-08-21": 1440,
       "2026-08-20": 1440,
       "2026-08-19": 1128,
-      "2026-12-01": 897,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -3736,8 +3737,8 @@
     "time": 618,
     "timeDay": 399,
     "timeWeek": 396,
-    "timeMonth": 578,
-    "timeYear": 630,
+    "timeMonth": 576,
+    "timeYear": 629,
     "dailyMinutesDown": {
       "2026-01-27": 15,
       "2026-01-29": 19,
@@ -3830,16 +3831,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.na-mic.org.ico",
     "slug": "itk-analysis-of-large-histology-datasets",
     "status": "down",
-    "uptime": "96.96%",
+    "uptime": "96.93%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "87.81%",
+    "uptimeYear": "87.67%",
     "time": 3384,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 3403,
+    "timeYear": 3408,
     "dailyMinutesDown": {
       "2026-07-06": 77,
       "2026-07-07": 252,
@@ -3905,7 +3906,8 @@
       "2026-10-22": 7,
       "2026-10-21": 1307,
       "2026-10-23": 291,
-      "2026-12-01": 898,
+      "2026-12-02": 154,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -3957,8 +3959,8 @@
     "time": 876,
     "timeDay": 931,
     "timeWeek": 830,
-    "timeMonth": 804,
-    "timeYear": 814,
+    "timeMonth": 809,
+    "timeYear": 813,
     "dailyMinutesDown": {
       "2026-03-20": 497,
       "2026-03-19": 1440,
@@ -4011,7 +4013,7 @@
     "time": 1286,
     "timeDay": 1543,
     "timeWeek": 1416,
-    "timeMonth": 1297,
+    "timeMonth": 1311,
     "timeYear": 1328,
     "dailyMinutesDown": {}
   },
@@ -4032,7 +4034,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 898,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -4395,8 +4398,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -4405,7 +4407,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/hapshistology.wikifoundry.com.ico",
     "slug": "haps-histology-image-database",
     "status": "down",
-    "uptime": "8.50%",
+    "uptime": "8.49%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -4416,7 +4418,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 899,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -4779,8 +4782,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -4789,18 +4791,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "bdgp-images-from-the-fly-express-database",
     "status": "down",
-    "uptime": "80.62%",
+    "uptime": "80.59%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "22.23%",
+    "uptimeYear": "22.10%",
     "time": 281,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 299,
+    "timeYear": 297,
     "dailyMinutesDown": {
-      "2026-12-01": 899,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -5101,8 +5104,8 @@
     "time": 883,
     "timeDay": 286,
     "timeWeek": 642,
-    "timeMonth": 699,
-    "timeYear": 740,
+    "timeMonth": 680,
+    "timeYear": 741,
     "dailyMinutesDown": {
       "2026-01-03": 16,
       "2026-01-16": 68,
@@ -5136,8 +5139,8 @@
     "time": 2557,
     "timeDay": 3883,
     "timeWeek": 3686,
-    "timeMonth": 3844,
-    "timeYear": 2579,
+    "timeMonth": 3843,
+    "timeYear": 2580,
     "dailyMinutesDown": {
       "2026-06-20": 288,
       "2026-06-21": 244,
@@ -5185,7 +5188,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/cmp.felk.cvut.cz.ico",
     "slug": "histology-cima-dataset",
     "status": "down",
-    "uptime": "49.23%",
+    "uptime": "49.21%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -5193,10 +5196,11 @@
     "time": 1522,
     "timeDay": 829,
     "timeWeek": 1394,
-    "timeMonth": 2286,
-    "timeYear": 1458,
+    "timeMonth": 2355,
+    "timeYear": 1457,
     "dailyMinutesDown": {
-      "2026-12-01": 899,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -5559,8 +5563,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -5615,7 +5618,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 899,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -5978,8 +5982,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -5988,7 +5991,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.chogenome.org.ico",
     "slug": "chinese-hamster-ovary-cells-cho-dataset",
     "status": "up",
-    "uptime": "94.67%",
+    "uptime": "94.68%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -5996,8 +5999,8 @@
     "time": 503,
     "timeDay": 688,
     "timeWeek": 413,
-    "timeMonth": 415,
-    "timeYear": 494,
+    "timeMonth": 416,
+    "timeYear": 493,
     "dailyMinutesDown": {
       "2026-01-08": 21,
       "2026-01-09": 18,
@@ -6044,7 +6047,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 900,
+      "2026-12-02": 155,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -6407,8 +6411,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -6446,7 +6449,7 @@
     "timeDay": 202,
     "timeWeek": 190,
     "timeMonth": 208,
-    "timeYear": 273,
+    "timeYear": 272,
     "dailyMinutesDown": {
       "2026-02-05": 1265,
       "2026-02-04": 119,
@@ -6469,8 +6472,8 @@
     "time": 564,
     "timeDay": 275,
     "timeWeek": 1934,
-    "timeMonth": 922,
-    "timeYear": 630,
+    "timeMonth": 929,
+    "timeYear": 631,
     "dailyMinutesDown": {
       "2025-12-15": 19,
       "2025-12-18": 17,
@@ -6553,8 +6556,8 @@
     "time": 947,
     "timeDay": 334,
     "timeWeek": 979,
-    "timeMonth": 1321,
-    "timeYear": 994,
+    "timeMonth": 1333,
+    "timeYear": 996,
     "dailyMinutesDown": {
       "2026-01-05": 28,
       "2026-01-09": 22,
@@ -6585,8 +6588,8 @@
     "time": 2601,
     "timeDay": 2033,
     "timeWeek": 1757,
-    "timeMonth": 1684,
-    "timeYear": 2532,
+    "timeMonth": 1699,
+    "timeYear": 2529,
     "dailyMinutesDown": {
       "2025-12-05": 55,
       "2025-12-04": 2,
@@ -6611,7 +6614,8 @@
     "timeMonth": 399,
     "timeYear": 923,
     "dailyMinutesDown": {
-      "2026-12-01": 900,
+      "2026-12-02": 156,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -6974,8 +6978,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -6992,7 +6995,7 @@
     "time": 531,
     "timeDay": 9167,
     "timeWeek": 1891,
-    "timeMonth": 746,
+    "timeMonth": 757,
     "timeYear": 522,
     "dailyMinutesDown": {}
   },
@@ -7028,8 +7031,8 @@
     "time": 626,
     "timeDay": 178,
     "timeWeek": 553,
-    "timeMonth": 495,
-    "timeYear": 732,
+    "timeMonth": 494,
+    "timeYear": 733,
     "dailyMinutesDown": {
       "2025-12-07": 47,
       "2025-12-08": 97,
