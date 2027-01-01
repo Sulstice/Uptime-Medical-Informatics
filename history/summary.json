@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 772,
-    "timeDay": 286,
-    "timeWeek": 932,
+    "timeDay": 0,
+    "timeWeek": 1026,
     "timeMonth": 957,
     "timeYear": 759,
     "dailyMinutesDown": {
@@ -34,12 +34,13 @@
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 316,
-    "timeDay": 203,
-    "timeWeek": 477,
+    "timeDay": 0,
+    "timeWeek": 524,
     "timeMonth": 576,
     "timeYear": 379,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 231,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -402,8 +403,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -412,7 +412,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ida.loni.usc.edu.ico",
     "slug": "loni-image-data-archive",
     "status": "down",
-    "uptime": "72.85%",
+    "uptime": "72.83%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -423,7 +423,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 231,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -786,8 +787,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -807,7 +807,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 231,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1170,8 +1171,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1180,16 +1180,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cancerimagingarchive.net.ico",
     "slug": "the-cancer-imaging-archive",
     "status": "down",
-    "uptime": "97.08%",
+    "uptime": "97.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "2.55%",
-    "uptimeYear": "88.25%",
+    "uptimeMonth": "1.16%",
+    "uptimeYear": "88.13%",
     "time": 1088,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 1187,
-    "timeYear": 1049,
+    "timeYear": 1047,
     "dailyMinutesDown": {
       "2026-07-01": 45,
       "2026-07-02": 195,
@@ -1246,7 +1246,8 @@
       "2026-11-27": 546,
       "2026-11-30": 236,
       "2026-11-29": 41,
-      "2026-12-31": 1065,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1295,7 +1296,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1658,8 +1660,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1674,10 +1675,10 @@
     "uptimeMonth": "98.29%",
     "uptimeYear": "98.01%",
     "time": 854,
-    "timeDay": 820,
-    "timeWeek": 839,
+    "timeDay": 0,
+    "timeWeek": 843,
     "timeMonth": 840,
-    "timeYear": 840,
+    "timeYear": 841,
     "dailyMinutesDown": {
       "2026-01-18": 122,
       "2026-01-17": 1440,
@@ -1743,12 +1744,13 @@
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 1443,
-    "timeDay": 590,
-    "timeWeek": 519,
+    "timeDay": 0,
+    "timeWeek": 509,
     "timeMonth": 559,
-    "timeYear": 1786,
+    "timeYear": 1781,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2111,8 +2113,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -2121,7 +2122,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/marathon.csee.usf.edu.ico",
     "slug": "ddsm-digital-database-for-screening-mammography",
     "status": "down",
-    "uptime": "24.96%",
+    "uptime": "24.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -2132,7 +2133,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1065,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2495,8 +2497,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -2529,10 +2530,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 327,
-    "timeDay": 204,
-    "timeWeek": 374,
+    "timeDay": 0,
+    "timeWeek": 398,
     "timeMonth": 329,
-    "timeYear": 341,
+    "timeYear": 340,
     "dailyMinutesDown": {}
   },
   {
@@ -2548,11 +2549,12 @@
     "uptimeYear": "0.00%",
     "time": 578,
     "timeDay": 0,
-    "timeWeek": 209,
+    "timeWeek": 213,
     "timeMonth": 230,
     "timeYear": 391,
     "dailyMinutesDown": {
-      "2026-12-31": 1066,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2915,8 +2917,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -2931,10 +2932,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 953,
-    "timeDay": 548,
-    "timeWeek": 606,
+    "timeDay": 0,
+    "timeWeek": 636,
     "timeMonth": 878,
-    "timeYear": 898,
+    "timeYear": 899,
     "dailyMinutesDown": {}
   },
   {
@@ -2949,8 +2950,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 755,
-    "timeDay": 533,
-    "timeWeek": 650,
+    "timeDay": 0,
+    "timeWeek": 679,
     "timeMonth": 865,
     "timeYear": 748,
     "dailyMinutesDown": {}
@@ -2985,10 +2986,10 @@
     "uptimeMonth": "97.84%",
     "uptimeYear": "99.82%",
     "time": 589,
-    "timeDay": 216,
-    "timeWeek": 648,
+    "timeDay": 0,
+    "timeWeek": 715,
     "timeMonth": 696,
-    "timeYear": 580,
+    "timeYear": 579,
     "dailyMinutesDown": {
       "2026-02-18": 19,
       "2026-12-10": 948
@@ -3000,16 +3001,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tma.im.ico",
     "slug": "stanford-tissue-microarray-database",
     "status": "down",
-    "uptime": "99.63%",
+    "uptime": "99.60%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "68.29%",
-    "uptimeMonth": "92.70%",
-    "uptimeYear": "98.69%",
+    "uptimeWeek": "62.27%",
+    "uptimeMonth": "91.32%",
+    "uptimeYear": "98.57%",
     "time": 701,
-    "timeDay": 19468,
-    "timeWeek": 7563,
+    "timeDay": 0,
+    "timeWeek": 8572,
     "timeMonth": 2389,
-    "timeYear": 784,
+    "timeYear": 786,
     "dailyMinutesDown": {
       "2026-03-27": 68,
       "2026-03-29": 0,
@@ -3026,7 +3027,8 @@
       "2026-07-26": 48,
       "2026-08-02": 246,
       "2026-08-01": 95,
-      "2026-12-31": 1066,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 691
     }
@@ -3037,14 +3039,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ipal.cnrs.fr.ico",
     "slug": "mitos-dataset",
     "status": "down",
-    "uptime": "32.08%",
+    "uptime": "32.07%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.04%",
     "time": 3031,
-    "timeDay": 2291,
-    "timeWeek": 2571,
+    "timeDay": 0,
+    "timeWeek": 2616,
     "timeMonth": 2139,
     "timeYear": 3719,
     "dailyMinutesDown": {
@@ -3337,8 +3339,8 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2026-12-31": 1066,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -3427,8 +3429,8 @@
     "uptimeMonth": "0.00%",
     "uptimeYear": "13.80%",
     "time": 627,
-    "timeDay": 145,
-    "timeWeek": 320,
+    "timeDay": 0,
+    "timeWeek": 348,
     "timeMonth": 347,
     "timeYear": 545,
     "dailyMinutesDown": {
@@ -3594,7 +3596,6 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
       "2026-08-17": 507,
       "2026-08-16": 1440,
       "2026-08-15": 1440,
@@ -3630,7 +3631,8 @@
       "2026-08-21": 1440,
       "2026-08-20": 1440,
       "2026-08-19": 1128,
-      "2026-12-31": 1066,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -3758,16 +3760,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/digitalpathologyassociation.org.ico",
     "slug": "dp-as-whole-slide-imaging-repository",
     "status": "up",
-    "uptime": "99.77%",
+    "uptime": "99.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.08%",
     "time": 633,
-    "timeDay": 647,
-    "timeWeek": 806,
+    "timeDay": 0,
+    "timeWeek": 673,
     "timeMonth": 727,
-    "timeYear": 639,
+    "timeYear": 638,
     "dailyMinutesDown": {
       "2026-01-27": 15,
       "2026-01-29": 19,
@@ -3860,16 +3862,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.na-mic.org.ico",
     "slug": "itk-analysis-of-large-histology-datasets",
     "status": "down",
-    "uptime": "95.01%",
+    "uptime": "94.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "79.55%",
+    "uptimeYear": "79.44%",
     "time": 3484,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 3622,
+    "timeYear": 3627,
     "dailyMinutesDown": {
       "2026-07-06": 77,
       "2026-07-07": 252,
@@ -3935,7 +3937,8 @@
       "2026-10-22": 7,
       "2026-10-21": 1307,
       "2026-10-23": 291,
-      "2026-12-31": 1066,
+      "2027-01-01": 232,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4015,10 +4018,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "91.21%",
     "time": 856,
-    "timeDay": 598,
-    "timeWeek": 821,
+    "timeDay": 0,
+    "timeWeek": 856,
     "timeMonth": 814,
-    "timeYear": 815,
+    "timeYear": 814,
     "dailyMinutesDown": {
       "2026-03-20": 497,
       "2026-03-19": 1440,
@@ -4069,8 +4072,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1312,
-    "timeDay": 1055,
-    "timeWeek": 1225,
+    "timeDay": 0,
+    "timeWeek": 1278,
     "timeMonth": 1405,
     "timeYear": 1344,
     "dailyMinutesDown": {}
@@ -4092,7 +4095,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1066,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4455,8 +4459,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -4476,7 +4479,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1066,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -4839,8 +4843,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -4849,18 +4852,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "bdgp-images-from-the-fly-express-database",
     "status": "down",
-    "uptime": "78.99%",
+    "uptime": "78.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "13.98%",
+    "uptimeYear": "13.86%",
     "time": 290,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 318,
+    "timeYear": 316,
     "dailyMinutesDown": {
-      "2026-12-31": 1066,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -5182,17 +5186,17 @@
     "url": "http://www.bioimage.ucsb.edu/research/biosegmentation",
     "icon": "https://icons.duckduckgo.com/ip3/www.bioimage.ucsb.edu.ico",
     "slug": "the-ucsb-bio-segmentation-benchmark-dataset",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.29%",
+    "uptimeDay": "99.56%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.28%",
     "uptimeYear": "99.69%",
     "time": 839,
-    "timeDay": 571,
-    "timeWeek": 590,
+    "timeDay": 0,
+    "timeWeek": 557,
     "timeMonth": 675,
-    "timeYear": 733,
+    "timeYear": 734,
     "dailyMinutesDown": {
       "2026-01-03": 16,
       "2026-01-16": 68,
@@ -5210,7 +5214,8 @@
       "2026-05-15": 20,
       "2026-05-14": 24,
       "2026-11-04": 479,
-      "2026-12-09": 310
+      "2026-12-09": 310,
+      "2027-01-01": 6
     }
   },
   {
@@ -5225,10 +5230,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.17%",
     "time": 2601,
-    "timeDay": 3600,
-    "timeWeek": 3249,
+    "timeDay": 0,
+    "timeWeek": 3138,
     "timeMonth": 3654,
-    "timeYear": 2584,
+    "timeYear": 2585,
     "dailyMinutesDown": {
       "2026-06-20": 288,
       "2026-06-21": 244,
@@ -5276,18 +5281,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/cmp.felk.cvut.cz.ico",
     "slug": "histology-cima-dataset",
     "status": "down",
-    "uptime": "48.23%",
+    "uptime": "48.22%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 1521,
-    "timeDay": 610,
-    "timeWeek": 1310,
+    "timeDay": 0,
+    "timeWeek": 1311,
     "timeMonth": 1579,
-    "timeYear": 1463,
+    "timeYear": 1461,
     "dailyMinutesDown": {
-      "2026-12-31": 1067,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -5650,8 +5656,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -5666,10 +5671,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.62%",
     "time": 695,
-    "timeDay": 538,
-    "timeWeek": 621,
+    "timeDay": 0,
+    "timeWeek": 641,
     "timeMonth": 644,
-    "timeYear": 654,
+    "timeYear": 653,
     "dailyMinutesDown": {
       "2026-03-02": 18,
       "2026-06-02": 201,
@@ -5706,7 +5711,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1067,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -6069,8 +6075,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -6085,10 +6090,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.14%",
     "time": 495,
-    "timeDay": 217,
-    "timeWeek": 465,
+    "timeDay": 0,
+    "timeWeek": 510,
     "timeMonth": 434,
-    "timeYear": 479,
+    "timeYear": 478,
     "dailyMinutesDown": {
       "2026-01-08": 21,
       "2026-01-09": 18,
@@ -6135,7 +6140,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1067,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -6498,8 +6504,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -6514,8 +6519,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 671,
-    "timeDay": 277,
-    "timeWeek": 410,
+    "timeDay": 0,
+    "timeWeek": 428,
     "timeMonth": 423,
     "timeYear": 589,
     "dailyMinutesDown": {}
@@ -6532,8 +6537,8 @@
     "uptimeMonth": "98.80%",
     "uptimeYear": "99.61%",
     "time": 290,
-    "timeDay": 90,
-    "timeWeek": 163,
+    "timeDay": 0,
+    "timeWeek": 178,
     "timeMonth": 195,
     "timeYear": 254,
     "dailyMinutesDown": {
@@ -6557,10 +6562,10 @@
     "uptimeMonth": "99.92%",
     "uptimeYear": "84.52%",
     "time": 588,
-    "timeDay": 430,
-    "timeWeek": 419,
+    "timeDay": 0,
+    "timeWeek": 389,
     "timeMonth": 766,
-    "timeYear": 634,
+    "timeYear": 635,
     "dailyMinutesDown": {
       "2026-02-03": 222,
       "2026-02-16": 22,
@@ -6640,10 +6645,10 @@
     "uptimeMonth": "97.51%",
     "uptimeYear": "99.61%",
     "time": 952,
-    "timeDay": 1005,
-    "timeWeek": 893,
+    "timeDay": 0,
+    "timeWeek": 754,
     "timeMonth": 990,
-    "timeYear": 1022,
+    "timeYear": 1024,
     "dailyMinutesDown": {
       "2026-01-05": 28,
       "2026-01-09": 22,
@@ -6675,8 +6680,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 2541,
-    "timeDay": 1357,
-    "timeWeek": 1710,
+    "timeDay": 0,
+    "timeWeek": 1765,
     "timeMonth": 1763,
     "timeYear": 2438,
     "dailyMinutesDown": {
@@ -6701,7 +6706,8 @@
     "timeMonth": 0,
     "timeYear": 858,
     "dailyMinutesDown": {
-      "2026-12-31": 1067,
+      "2027-01-01": 233,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -7064,8 +7070,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -7080,10 +7085,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 521,
-    "timeDay": 479,
-    "timeWeek": 521,
+    "timeDay": 544,
+    "timeWeek": 534,
     "timeMonth": 683,
-    "timeYear": 521,
+    "timeYear": 522,
     "dailyMinutesDown": {}
   },
   {
@@ -7116,10 +7121,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
     "time": 698,
-    "timeDay": 168,
-    "timeWeek": 346,
+    "timeDay": 0,
+    "timeWeek": 383,
     "timeMonth": 455,
-    "timeYear": 624,
+    "timeYear": 625,
     "dailyMinutesDown": {
       "2026-02-03": 37,
       "2026-03-11": 66,
